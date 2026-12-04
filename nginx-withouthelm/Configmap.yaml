@@ -1,1 +1,10 @@
-a
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dummy-config
+  namespace: default
+data:
+  APP_NAME: "nginx-demo"
+  APP_ENV: "development"
+  APP_PORT: "8080"
+  MESSAGE: "Hello from Kubernetes ConfigMap"
